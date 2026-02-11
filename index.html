@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhanupratap Singh | Portfolio</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="glass-nav">
+        <div class="logo">BS</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" style="text-align: center; padding: 8rem 0 4rem;">
+        <div class="container" data-aos="zoom-in">
+            <div class="profile-wrapper">
+                <img src="Profile.png" alt="Bhanupratap Singh" class="profile-img">
+            </div>
+
+            <h1 class="hero-name">Bhanupratap Singh</h1>
+            <h2 class="hero-title">Data Analyst | CSE (Data Science)</h2>
+            
+            <p class="hero-tagline">
+                Turning Data Into Decisions
+                <br>
+                <span style="font-size: 0.9rem; color: var(--primary); margin-top: 5px; display: block;">
+                    Java | Python | C++ | SQL | Power BI
+                </span>
+            </p>
+
+            <div style="margin-top: 2rem;">
+                <a href="#contact" class="btn btn-primary">Contact Me</a>
+                <a href="https://github.com/Bhanupratap12singh" target="_blank" class="btn btn-outline" style="color: white; border-color: white;">
+                    <i class="fab fa-github"></i> GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="container">
+        <h2 class="section-title" data-aos="fade-down">Professional Profile</h2>
+        
+        <div class="about-grid">
+            <div class="glass-card sidebar" data-aos="fade-right">
+                <h3>Quick Overview</h3>
+                <hr class="divider">
+                
+                <div class="fact-item">
+                    <div class="icon-box"><i class="fas fa-map-marker-alt"></i></div>
+                    <div><small>Location</small><br><strong>Phagwara, Punjab</strong></div>
+                </div>
+                <div class="fact-item">
+                    <div class="icon-box"><i class="fas fa-graduation-cap"></i></div>
+                    <div><small>Degree</small><br><strong>B.Tech CSE (2023-27)</strong></div>
+                </div>
+                <div class="fact-item">
+                    <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                    <div><small>Email</small><br><a href="mailto:satyamsingh221203@gmail.com" style="font-size: 0.8rem;">satyamsingh...</a></div>
+                </div>
+                
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/bhanupratap-singh" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/Bhanupratap12singh" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="mailto:satyamsingh221203@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <div class="glass-card content" data-aos="fade-left">
+                <h3 class="highlight">About Me</h3>
+                <p>
+                    I am a <strong>B.Tech CSE (Data Science)</strong> undergraduate at Lovely Professional University with a strong foundation in programming and data analytics. My academic training has equipped me with practical skills in <strong>Java, Python, SQL, and Power BI</strong>.
+                </p>
+                <br>
+                <p>
+                    I have demonstrated strong problem-solving skills through my achievements, including securing <strong>Rank 2 in the CodeXtreme 2.0 Hackathon</strong>. I am committed to building a career where I can apply structured problem-solving and analytical thinking to build impactful software solutions.
+                </p>
+                
+                <div style="margin-top: 2rem;">
+                    <h4 style="color: var(--text-muted); margin-bottom: 0.5rem;">Core Skills</h4>
+                    <div class="tags">
+                        <span class="tag skill-highlight">Java</span>
+                        <span class="tag skill-highlight">Python</span>
+                        <span class="tag skill-highlight">C++</span>
+                        <span class="tag skill-highlight">Data Analysis</span>
+                        <span class="tag skill-highlight">Android Studio</span>
+                        <span class="tag skill-highlight">MySQL</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="resume" class="container">
+        <h2 class="section-title" data-aos="zoom-in" style="margin-bottom: 1rem;">My Resume</h2>
+        
+        <div style="text-align: center; margin-bottom: 2rem;" data-aos="fade-up">
+            <a href="resume.pdf" download class="btn btn-primary">
+                <i class="fas fa-download"></i> Download Resume
+            </a>
+        </div>
+        
+        <div class="tabs" data-aos="fade-up">
+            <button class="tab-btn active" onclick="openTab(event, 'education')">Education</button>
+            <button class="tab-btn" onclick="openTab(event, 'training')">Training & Certs</button>
+            <button class="tab-btn" onclick="openTab(event, 'skills')">Technical Skills</button>
+            <button class="tab-btn" onclick="openTab(event, 'achievements')">Achievements</button>
+        </div>
+
+        <div id="education" class="tab-content active glass-card" data-aos="fade-up">
+            <div class="resume-item">
+                <h4>B.Tech - Computer Science & Engineering</h4>
+                <small class="date">Lovely Professional University | Oct 2023 - Present</small>
+            </div>
+            <div class="resume-item">
+                <h4>Intermediate (12th Grade)</h4>
+                <small class="date">Chandraprabha Public School | 2021 - 2022</small>
+            </div>
+            <div class="resume-item">
+                <h4>Matriculation (10th Grade)</h4>
+                <small class="date">Chandraprabha Public School | 2019 - 2020</small>
+            </div>
+        </div>
+
+        <div id="training" class="tab-content glass-card">
+            <div class="resume-item">
+                <h4>Data Structures and Algorithms (Java)</h4>
+                <small class="date">Training | Jun '25 - July '25</small>
+                <p>Mastered OOP, complexity analysis, recursion, DP, and graphs.</p>
+            </div>
+            <div class="resume-item">
+                <h4>Affective Computing</h4>
+                <small class="date">NPTEL Certification | July 2024</small>
+            </div>
+            <div class="resume-item">
+                <h4>Legacy Responsive Web Design V8</h4>
+                <small class="date">freeCodeCamp | Nov 2023</small>
+            </div>
+        </div>
+
+        <div id="skills" class="tab-content glass-card">
+            <h4 style="color: var(--primary); margin-bottom: 1rem;">Languages & Frameworks</h4>
+            <div class="skills-grid" style="margin-bottom: 1.5rem;">
+                <span class="skill-tag">Java</span>
+                <span class="skill-tag">C / C++</span>
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Kotlin</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">HTML / CSS</span>
+            </div>
+            
+            <h4 style="color: var(--primary); margin-bottom: 1rem;">Tools & Platforms</h4>
+            <div class="skills-grid">
+                <span class="skill-tag">Android Studio</span>
+                <span class="skill-tag">Power BI</span>
+                <span class="skill-tag">Excel</span>
+                <span class="skill-tag">MySQL</span>
+                <span class="skill-tag">Git/GitHub</span>
+            </div>
+        </div>
+
+        <div id="achievements" class="tab-content glass-card">
+            <div class="resume-item">
+                <h4>Rank 2 - CodeXtreme 2.0</h4>
+                <small class="date">Neo Codeathon | LPU Punjab | Apr 2024</small>
+                <p>Secured 2nd position in a competitive coding event.</p>
+            </div>
+            <div class="resume-item">
+                <h4>Community Development</h4>
+                <small class="date">Volunteering</small>
+                <p>Provided study materials to students through donation initiatives.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="container">
+        <h2 class="section-title" data-aos="zoom-in">Featured Projects</h2>
+        
+        <div class="projects-grid">
+            <div class="glass-card project-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="project-img">
+                    <img src="image.png" alt="Reminder Plus">
+                </div>
+                <div class="project-info">
+                    <h3>Reminder Plus</h3>
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                    <p>Smart scheduling system with dynamic notifications and calendar integration.</p>
+                </div>
+            </div>
+
+            <div class="glass-card project-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="project-img">
+                    <img src="img2.png" alt="Loan Planner">
+                </div>
+                <div class="project-info">
+                    <h3>AI Loan Planner</h3>
+                    <div class="tags">
+                        <span class="tag">Flask</span>
+                        <span class="tag">AI/ML</span>
+                    </div>
+                    <p>AI-driven repayment planner utilizing Avalanche and Snowball strategies.</p>
+                </div>
+            </div>
+
+            <div class="glass-card project-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="project-img">
+                    <img src="img4.jpg" alt="Uni System">
+                </div>
+                <div class="project-info">
+                    <h3>University Mgmt System</h3>
+                    <div class="tags">
+                        <span class="tag">MySQL</span>
+                        <span class="tag">Web</span>
+                    </div>
+                    <p>Responsive platform for managing student profiles and academic requests.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container" style="text-align: center; padding-bottom: 4rem;">
+        <div class="glass-card" data-aos="zoom-in">
+            <h2 class="highlight">Let's Connect</h2>
+            <p style="margin: 1rem 0;">I am actively seeking opportunities to apply my skills in a professional setting.</p>
+            
+            <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+                <a href="mailto:satyamsingh221203@gmail.com" class="btn btn-primary">
+                    <i class="fas fa-envelope"></i> Email Me
+                </a>
+                <a href="tel:+919125246232" class="btn btn-outline" style="color: white; border-color: white;">
+                    <i class="fas fa-phone"></i> Call Me
+                </a>
+                <a href="https://github.com/Bhanupratap12singh" target="_blank" class="btn btn-outline" style="color: white; border-color: white;">
+                    <i class="fab fa-github"></i> GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
